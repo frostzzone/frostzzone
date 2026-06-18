@@ -1,12 +1,11 @@
 ### My name is frostzzone!
-  - 😄 Pronouns: He/Him
-  - 💾 Html, Css, javascript, python, haxe, lua & "Scratch" Coder
-  - 🤖 I make some discord bots and random projects
+  - 😄 Pronouns: Any/All
+  - 💾 coding languages used: Javascript, python, haxe, lua
+  - 🤖 I make some random projects
   - 📫 Discord: [Server](https://discord.gg/b8eTCEZjDT)
   - 🔭 Workin' on stuff...
   - 💬 Easiest way to contact me: 
     - Discord: [@frostzzone](https://discord.com/users/712342308565024818)
-    - Scratch: [frostzzone](https://scratch.mit.edu/users/frostzzone/)
 
 I lorv open source
 
@@ -18,7 +17,7 @@ I lorv open source
   <img align="center" src="https://github-vercel-deployment-psi.vercel.app/api/top-langs/?username=frostzzone&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515" alt="Used languages"/>
 </a>
 
-<br><br>
+<!--<br><br>
 <a href="https://github.com/frostzzone/scratch-for-discord">
   <img align="center" src="https://github-vercel-deployment-psi.vercel.app/api/pin?username=frostzzone&repo=scratch-for-discord&theme=dark&show_owner=true" alt="scratch-for-discord"/>
 </a>
@@ -30,7 +29,7 @@ I lorv open source
 </a>
   <a href="https://github.com/frostzzone/fnf-song-converter/tree/frostzzone-tweaks">
   <img align="center" src="https://github-vercel-deployment-psi.vercel.app/api/pin?username=frostzzone&repo=fnf-song-converter&theme=dark&show_owner=true" alt="fnf-song-converter"/>
-</a>
+</a>-->
 
 
 <!--
